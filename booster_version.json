@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.4.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v2.4.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v2.4.0",
-  "release_notes": "RB Booster Pro v2.4.0:\n- Khắc phục triệt để hiện tượng đen nền Desktop / ẩn thanh Taskbar khi bật hết các công tắc và bấm Boost\n- Tự động phục hồi an toàn Windows Explorer Shell ngay khi mở ứng dụng\n- Sửa lỗi tràn lề cột phải và cắt chữ biểu đồ trên màn hình thu phóng DPI 125% / 150%",
-  "changelog": "RB Booster Pro v2.4.0",
+  "latest_version": "2.5.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v2.5.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v2.5.0",
+  "release_notes": "RB Booster Pro v2.5.0 (Pure Native Nuitka Onefile):\n- Khắc phục triệt để lỗi 'Security validation failure: failed to obtain executable path for parent proces!' khi tự động cập nhật từ các bản cũ (v2.2.0 / v2.3.0 / v2.4.0)\n- Chuyển hoàn toàn sang nhân biên dịch Nuitka Native Onefile thuần C/x64 (dung lượng giảm gần 50%, tốc độ tải cập nhật nhanh gấp đôi, bảo mật mã máy toàn diện)",
+  "changelog": "RB Booster Pro v2.5.0",
   "mandatory": false,
-  "sha256": "0739440815ec80e28d5270cb4f98daf8956ea2544a465ad3813c995ebccae1d6"
+  "sha256": "ad527adfa6f386cd9751e40cea872dae39631c09b377f177f466e5ae9b4b9ad5"
 }
