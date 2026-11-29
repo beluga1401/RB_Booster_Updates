@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.5.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v2.5.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v2.5.0",
-  "release_notes": "RB Booster Pro v2.5.0 (Pure Native Nuitka Onefile):\n- Khắc phục triệt để lỗi 'Security validation failure: failed to obtain executable path for parent proces!' khi tự động cập nhật từ các bản cũ (v2.2.0 / v2.3.0 / v2.4.0)\n- Chuyển hoàn toàn sang nhân biên dịch Nuitka Native Onefile thuần C/x64 (dung lượng giảm gần 50%, tốc độ tải cập nhật nhanh gấp đôi, bảo mật mã máy toàn diện)",
-  "changelog": "RB Booster Pro v2.5.0",
+  "latest_version": "2.6.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v2.6.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v2.6.0",
+  "release_notes": "RB Booster Pro v2.6.0:\n- Tự động cài đặt chuẩn ứng dụng Windows vào %LOCALAPPDATA%\\Programs\\RBBoosterPro\n- Tích hợp thẳng vào Windows Search (Win + S), Start Menu, Desktop Shortcut, Win + R (rbbooster) và danh sách Installed Apps của Windows\n- Bổ sung quản lý Cài đặt / Tạo lại Shortcut / Gỡ cài đặt ngay trong ứng dụng",
+  "changelog": "RB Booster Pro v2.6.0",
   "mandatory": false,
-  "sha256": "ad527adfa6f386cd9751e40cea872dae39631c09b377f177f466e5ae9b4b9ad5"
+  "sha256": "b087394b5fe2381bd681ace18f2d83d8ad201c7d134246d19f5d377fcc38fb7c"
 }
