@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.3.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v2.3.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v2.3.0",
-  "release_notes": "RB Booster Pro v2.3.0:\n- Khóa bảo vệ an toàn 100% toàn bộ trình duyệt (Chrome, Edge, Brave, Cốc Cốc, Firefox, Opera...): không tắt, không đóng băng, không clean/xả RAM trình duyệt\n- Gỡ bỏ các khóa chặn Background/Prelaunch trình duyệt trong Bare-Metal Boot",
-  "changelog": "RB Booster Pro v2.3.0",
+  "latest_version": "2.4.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v2.4.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v2.4.0",
+  "release_notes": "RB Booster Pro v2.4.0:\n- Khắc phục triệt để hiện tượng đen nền Desktop / ẩn thanh Taskbar khi bật hết các công tắc và bấm Boost\n- Tự động phục hồi an toàn Windows Explorer Shell ngay khi mở ứng dụng\n- Sửa lỗi tràn lề cột phải và cắt chữ biểu đồ trên màn hình thu phóng DPI 125% / 150%",
+  "changelog": "RB Booster Pro v2.4.0",
   "mandatory": false,
-  "sha256": "737eb1e1406f4c641fac3021c5f0a45289b945fbb603f39cdceb9b73b8a09ebb"
+  "sha256": "0739440815ec80e28d5270cb4f98daf8956ea2544a465ad3813c995ebccae1d6"
 }
