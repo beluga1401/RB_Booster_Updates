@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.8.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v2.8.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v2.8.0",
-  "release_notes": "v2.8.0: Khoa bao ve cap thu muc va dich vu tuyet doi cho Riot Vanguard (vgc, vgk, vgm), Riot Client, VALORANT (EpicWebHelper) & Intel PTT TPM 2.0.",
-  "changelog": "RB Booster Pro v2.8.0",
+  "latest_version": "3.0.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v3.0.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v3.0.0",
+  "release_notes": "v3.0.0 Final: Nang cap he thong tu dong cap nhat RB Cloud OTA chong loi lau dai (PowerShell UTF-8 ho tro duong dan tieng Viet, tach luong an toan, xac thuc PE+SHA256, tu dong dong bo ban cai Windows); khoa bao ve toan dien Anti-Cheat (Riot Vanguard, EAC, BattlEye, FACEIT, EA AC, ACE, Ricochet, TPM 2.0) & bo sung nut Sua loi Game & Anti-Cheat 1-Click ngay trong app.",
+  "changelog": "RB Booster Pro v3.0.0",
   "mandatory": false,
-  "sha256": "f9735d320231f90c80c907f6ac8fafd54f04cc52b4580038edaaa52962c96c3a"
+  "sha256": "292950b0c987115ad38461046b4d52a26d8a9eb81420f56672fbba1d426cd423"
 }
