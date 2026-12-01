@@ -1,13 +1,13 @@
 {
-  "latest_version": "5.2.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.2.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v5.2.0",
-  "release_notes": "• Sửa triệt để lỗi crash/văng app khi nhập Key ULTRA từ bản Pro (loại bỏ os._exit khi cài tách file, tách hoàn toàn manifest Pro/ULTRA & Job-Object breakaway).\\n• Chuyển đổi qua lại 1 chạm giữa RB Booster Pro và RB Booster ULTRA: kích hoạt BULTRA xong tự mở ULTRA, kèm nút '← Về bản Pro' trong ULTRA và 'Sang bản ULTRA →' trong Pro.\\n• Tích hợp Universal Updater v5.2.0 bền vững sau Restart.",
-  "changelog": "RB Booster Pro v5.2.0",
+  "latest_version": "5.3.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.3.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v5.3.0",
+  "release_notes": "Cập nhật v5.3.0: Nâng cấp kiến trúc Profile U-1..U-4 phần cứng/kernel chuyên sâu & giao diện OLED Obsidian-Titanium độc quyền trên bản ULTRA; tối ưu chuyển đổi song phương Pro <-> ULTRA.",
+  "changelog": "RB Booster Pro v5.3.0",
   "mandatory": false,
-  "sha256": "44f14597172ed5ccbe964f1520c344f41ea303e4629d278198871e2190534d68",
-  "ultra_latest_version": "5.2.0",
-  "ultra_download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.2.0/RB_Booster_ULTRA_Key.exe",
-  "ultra_sha256": "602b7d18764f9f9cd0a2e329a33f9aa2803939411884f4e01ea655e7a8820fdd",
-  "ultra_release_notes": "• RB Booster ULTRA v5.2.0: bản riêng nhận Key ULTRA BOOSTER (BULTRA-...), tích hợp nút '← Về bản Pro' chuyển qua lại tức thì và Universal Updater chống mất cập nhật sau Restart."
+  "sha256": "d9569f3d49aecc85496b57c0e0e5bbdbe837bfdc9c3cc0912f0829204467fae5",
+  "ultra_latest_version": "5.3.0",
+  "ultra_download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.3.0/RB_Booster_ULTRA_Key.exe",
+  "ultra_sha256": "e7a08e07ea03ae4d36b6f2c255160bba13f0bd570458f6d9f28c2cba3747c8b9",
+  "ultra_release_notes": "RB Booster ULTRA v5.3.0: 4 Profile phần cứng sâu U-1..U-4 (Quantum 0x26, P-Core Pin, EcoQoS/HighQoS, PCIe ASPM Off, DirectFlip, MemReduct 3-Pass + Hold 6s) & giao diện OLED Obsidian-Titanium cao cấp."
 }
