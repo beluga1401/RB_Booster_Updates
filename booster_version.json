@@ -1,9 +1,9 @@
 {
-  "latest_version": "3.1.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v3.1.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v3.1.0",
-  "release_notes": "v3.1.0 Final: Fix dut diem loi SSL CERTIFICATE_VERIFY_FAILED khi tu cap nhat tren Windows rut gon (nhung san bo chung chi goc Mozilla CA + co che du phong Windows Schannel curl/NET, xac thuc PE + SHA-256), cap nhat PowerShell UTF-8 ho tro duong dan tieng Viet, khoa toan dien Anti-Cheat (Riot Vanguard, EAC, BattlEye, FACEIT, EA AC, ACE, TPM 2.0) & nut Sua loi Game 1-Click.",
-  "changelog": "RB Booster Pro v3.1.0",
+  "latest_version": "4.0.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v4.0.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v4.0.0",
+  "release_notes": "v4.0.0 Final: 4 Profile toi uu & don rac theo cap do (Light, Balanced, Gaming, Deep Clean + tu tao System Restore Point); Module toi uu on dinh mang DNS/Winsock/TCP-IP chuan Windows; Nut Khoi phuc (Revert) hoan tac dich vu, Power Plan & animation; Nhat ky thoi gian thuc & an toan 100% Anti-Cheat (User-Mode).",
+  "changelog": "RB Booster Pro v4.0.0",
   "mandatory": false,
-  "sha256": "c63a8f598af09313d86b4da3f11ea3b35f3ccf72a1e455f9faac99cd179496cc"
+  "sha256": "b85a2783510807baa7304e7da426b792fdc60319ad7ba77eeddb05a3aaa0c642"
 }
