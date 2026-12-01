@@ -1,9 +1,13 @@
 {
-  "latest_version": "5.0.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.0.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v5.0.0",
-  "release_notes": "• Tùy chọn cập nhật 3 lựa chọn mới: Nâng cấp thẳng lên RB Booster ULTRA (QR 49k · nội dung upbanultra + tạo Ticket lấy Key), Cập nhật bản Pro mới nhất, hoặc Ở lại bản hiện tại.\n• Ra mắt RB Booster ULTRA: CPU Topology (P-Core/CCD0 Pinning), RB Ultra Power Plan (0% Core Parking), MMCSS Games.\n• Cảm biến GPU & VRAM trực tiếp, tắt MPO trị giật Alt-Tab Win 11, MSI Mode PCI, USB Anti-Freeze, QoS DSCP 46, NIC Low-Latency, Mini HUD Overlay (không inject DLL) & Snapshot Rollback 1 chạm.",
-  "changelog": "RB Booster Pro v5.0.0",
+  "latest_version": "5.1.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.1.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v5.1.0",
+  "release_notes": "• Universal Update v5.1.0: khắc phục triệt để lỗi mất bản cập nhật sau Restart (Unblock-File MOTW, PE FileVersion Anti-Downgrade, đồng bộ đa điểm Desktop/Downloads/LOCALAPPDATA & Autostart Task).\\n• Tách riêng hoàn toàn RB Booster ULTRA (chỉ nhận Key ULTRA BOOSTER BULTRA-... từ KeyPanel).\\n• Cập nhật thẻ QR MB Bank nguyên bản & thông tin Owner đầy đủ (guns.lol/itsbeluga123).",
+  "changelog": "RB Booster Pro v5.1.0",
   "mandatory": false,
-  "sha256": "6f86c30b117fff670bbecd855cdd1fd31428f93aab02765bc8c9a935ca9ed863"
+  "sha256": "b1fe06608dcf81b65c512da19531a690d079df2c41f75e420eb74eb608268c02",
+  "ultra_latest_version": "5.1.0",
+  "ultra_download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.1.0/RB_Booster_ULTRA_Key.exe",
+  "ultra_sha256": "5b9361b23415471b753bab4574263519e7ee2da8b6ddb78beeadabf14f75a533",
+  "ultra_release_notes": "• RB Booster ULTRA v5.1.0 (Bản riêng biệt): chỉ nhận Key mục ULTRA BOOSTER (BULTRA-...) trên KeyPanel.\\n• Tích hợp Universal Updater chống mất bản cập nhật sau khi Restart máy."
 }
