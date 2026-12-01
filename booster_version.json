@@ -1,9 +1,9 @@
 {
-  "latest_version": "4.3.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v4.3.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v4.3.0",
-  "release_notes": "• Thiết kế Carbon-Graphite Zero-Slop hoàn toàn mới: nền trung tính #0b0c0e/#141518, loại bỏ khung viền lồng ghép và nút màu neon.\n• Thanh phân bổ RAM ngang (Active vs Available) + danh sách thông số hairline + biểu đồ tải 60s tích hợp.\n• Thẻ ProfileTierCard tối giản, một nút hành động chính duy nhất mỗi màn hình & danh sách bật/tắt phân tầng gọn gàng.\n• Dải Ping hợp nhất 3 cột, nút chọn DNS phản ánh trạng thái thực tế & đồng bộ giao diện Kích hoạt/Cập nhật.",
-  "changelog": "RB Booster Pro v4.3.0",
+  "latest_version": "5.0.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.0.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v5.0.0",
+  "release_notes": "• Tùy chọn cập nhật 3 lựa chọn mới: Nâng cấp thẳng lên RB Booster ULTRA (QR 49k · nội dung upbanultra + tạo Ticket lấy Key), Cập nhật bản Pro mới nhất, hoặc Ở lại bản hiện tại.\n• Ra mắt RB Booster ULTRA: CPU Topology (P-Core/CCD0 Pinning), RB Ultra Power Plan (0% Core Parking), MMCSS Games.\n• Cảm biến GPU & VRAM trực tiếp, tắt MPO trị giật Alt-Tab Win 11, MSI Mode PCI, USB Anti-Freeze, QoS DSCP 46, NIC Low-Latency, Mini HUD Overlay (không inject DLL) & Snapshot Rollback 1 chạm.",
+  "changelog": "RB Booster Pro v5.0.0",
   "mandatory": false,
-  "sha256": "84e7319b8bd5b674d3ced687a2f0736e55680bfa11a74a5bfad72c95a39ed66f"
+  "sha256": "6f86c30b117fff670bbecd855cdd1fd31428f93aab02765bc8c9a935ca9ed863"
 }
