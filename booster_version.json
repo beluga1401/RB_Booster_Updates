@@ -1,9 +1,9 @@
 {
-  "latest_version": "4.1.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v4.1.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v4.1.0",
-  "release_notes": "v4.1.0 Final: Bo clean o dia khoi Level 4 Deep Clean (tranh khop frame / giu nguyen Shader & tep); nang cap bo xa RAM 2-Pass chuan Mem Reduct (fix quyen token x64, trim WorkingSet, SetSystemFileCacheSize, Modified, Standby & PageCombine) kem che do Giu RAM thap lien tuc (Auto-Hold 10s-60s) an toan tuyet doi Anti-Cheat.",
-  "changelog": "RB Booster Pro v4.1.0",
+  "latest_version": "4.2.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v4.2.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v4.2.0",
+  "release_notes": "• Giao diện Carbon-Obsidian Flagship v4.2.0 hoàn toàn mới: đồng hồ RAM 24 vạch chia, biểu đồ Sparkline 60s mượt mà & 4 thẻ ProfileTierCard phát sáng tương tác.\n• Bố cục lại Dashboard + Tab Khởi động & Dịch vụ sạch thoáng, sửa lỗi căn lề/ký tự nút bấm & đồng bộ giao diện Kích hoạt/Cập nhật.\n• Tích hợp MemReduct 2-Pass + Auto-Hold giữ RAM trống thấp liên tục (Deep Clean bỏ dọn ổ đĩa).\n• Thuần 100% User-Mode an toàn tuyệt đối cho Riot Vanguard, EAC, BattlEye, FACEIT.",
+  "changelog": "RB Booster Pro v4.2.0",
   "mandatory": false,
-  "sha256": "b822374c702eac4701a811501cd30f98ad36e5616496bb1ca4de5ed3a79853f4"
+  "sha256": "0f5a93253d010154d4e78d44a92d8d9d83a4997df3addd9f7ff7b1ac86d4edcd"
 }
