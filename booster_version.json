@@ -1,9 +1,9 @@
 {
-  "latest_version": "4.2.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v4.2.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v4.2.0",
-  "release_notes": "• Giao diện Carbon-Obsidian Flagship v4.2.0 hoàn toàn mới: đồng hồ RAM 24 vạch chia, biểu đồ Sparkline 60s mượt mà & 4 thẻ ProfileTierCard phát sáng tương tác.\n• Bố cục lại Dashboard + Tab Khởi động & Dịch vụ sạch thoáng, sửa lỗi căn lề/ký tự nút bấm & đồng bộ giao diện Kích hoạt/Cập nhật.\n• Tích hợp MemReduct 2-Pass + Auto-Hold giữ RAM trống thấp liên tục (Deep Clean bỏ dọn ổ đĩa).\n• Thuần 100% User-Mode an toàn tuyệt đối cho Riot Vanguard, EAC, BattlEye, FACEIT.",
-  "changelog": "RB Booster Pro v4.2.0",
+  "latest_version": "4.3.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v4.3.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v4.3.0",
+  "release_notes": "• Thiết kế Carbon-Graphite Zero-Slop hoàn toàn mới: nền trung tính #0b0c0e/#141518, loại bỏ khung viền lồng ghép và nút màu neon.\n• Thanh phân bổ RAM ngang (Active vs Available) + danh sách thông số hairline + biểu đồ tải 60s tích hợp.\n• Thẻ ProfileTierCard tối giản, một nút hành động chính duy nhất mỗi màn hình & danh sách bật/tắt phân tầng gọn gàng.\n• Dải Ping hợp nhất 3 cột, nút chọn DNS phản ánh trạng thái thực tế & đồng bộ giao diện Kích hoạt/Cập nhật.",
+  "changelog": "RB Booster Pro v4.3.0",
   "mandatory": false,
-  "sha256": "0f5a93253d010154d4e78d44a92d8d9d83a4997df3addd9f7ff7b1ac86d4edcd"
+  "sha256": "84e7319b8bd5b674d3ced687a2f0736e55680bfa11a74a5bfad72c95a39ed66f"
 }
