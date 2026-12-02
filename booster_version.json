@@ -1,13 +1,15 @@
 {
-  "latest_version": "5.3.0",
-  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.3.0/RB_Booster_Pro_Key.exe",
-  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v5.3.0",
-  "release_notes": "Cập nhật v5.3.0: Nâng cấp kiến trúc Profile U-1..U-4 phần cứng/kernel chuyên sâu & giao diện OLED Obsidian-Titanium độc quyền trên bản ULTRA; tối ưu chuyển đổi song phương Pro <-> ULTRA.",
-  "changelog": "RB Booster Pro v5.3.0",
+  "latest_version": "5.4.0",
+  "download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.4.0/RB_Booster_Pro_Key.exe",
+  "html_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/tag/booster-v5.4.0",
+  "release_notes": "Cập nhật v5.4.0: Sửa triệt để lỗi văng app khi Update bằng Atomic In-Process Swap + Setup Installer chính thức, tối ưu RAM/I/O chống Stutter, giảm Input Delay (Timer 0.50ms), hệ thống biểu đồ ULTRA 2x2 trực quan và gia cố bảo mật Key/TLS Pinning.",
+  "changelog": "RB Booster Pro v5.4.0",
   "mandatory": false,
-  "sha256": "d9569f3d49aecc85496b57c0e0e5bbdbe837bfdc9c3cc0912f0829204467fae5",
-  "ultra_latest_version": "5.3.0",
-  "ultra_download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.3.0/RB_Booster_ULTRA_Key.exe",
-  "ultra_sha256": "e7a08e07ea03ae4d36b6f2c255160bba13f0bd570458f6d9f28c2cba3747c8b9",
-  "ultra_release_notes": "RB Booster ULTRA v5.3.0: 4 Profile phần cứng sâu U-1..U-4 (Quantum 0x26, P-Core Pin, EcoQoS/HighQoS, PCIe ASPM Off, DirectFlip, MemReduct 3-Pass + Hold 6s) & giao diện OLED Obsidian-Titanium cao cấp."
+  "sha256": "5c9cb0a184510b73d1080788a301b9b668aafe2ce8efc84832a4eb99b2257616",
+  "setup_download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.4.0/RB_Booster_Setup.exe",
+  "setup_sha256": "a867c35dad5d8cfe53bdde03e9c5a6c882d01de55b08282dde06361cd23a9d4c",
+  "ultra_latest_version": "5.4.0",
+  "ultra_download_url": "https://github.com/beluga1401/RB_Booster_Updates/releases/download/booster-v5.4.0/RB_Booster_ULTRA_Key.exe",
+  "ultra_sha256": "7739478ca086aaf0947b4a5aedc635c4d462c871a687c0b11fc2edc40bf8d522",
+  "ultra_release_notes": "RB Booster ULTRA v5.4.0: Update không văng app, biểu đồ 2x2 CPU/GPU/RAM/Ping & Scope 4 kênh, lọc RAM/I/O/Standby chống Stutter, giảm Input Delay 0.50ms và bảo vệ Key HWID + TLS Pinning."
 }
